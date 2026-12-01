@@ -56,7 +56,7 @@ class Board:
         self.screen = screen
         self.difficulty = difficulty
 
-        removed_map = {"easy": 1, "medium": 40, "hard": 50}
+        removed_map = {"easy": 30, "medium": 40, "hard": 50}
         removed_cells = removed_map.get(difficulty, 30)
 
         self.board = generate_sudoku(9, removed_cells)
